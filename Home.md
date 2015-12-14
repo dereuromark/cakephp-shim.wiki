@@ -1,0 +1,52 @@
+Shimming overview for a CakePHP app.
+
+## Model
+
+| Before | 2.x with Shim | 3.x with Shim |
+|---|---|---|
+| field() | fieldByConditions() | field() |
+| saveField() | saveFieldById() | saveField() |
+| hasAny() | find('count') directly | - |
+| updateAll() | updateAllJoinless() | updateAll() |
+| deleteAll() with callbacks | deleteAllJoinless() | deleteAll() |
+| deleteAll() without callbacks | deleteAllRaw() | ? |
+| find('first') with exeption | get()/record() | get()/record() |
+| save($array) | save($array) | saveArray($array) | 
+| $this->Behaviors->load() | $this->addBehavior() | $this->addBehavior |
+| $this->Behaviors->unload() | $this->removeBehavior() | $this->removeBehavior |
+| $this->Behaviors->loaded() | $this->hasBehavior() | $this->hasBehavior() |
+| $this->... (alias, table, ...) | $this->...() | $this->...() |
+
+## Controller
+
+| Before | 2.x with Shim | 3.x with Shim |
+|---|---|---|
+| $this->Components->load() | loadComponent() | loadComponent() |
+| __construct() overwriting | initialize() | initialize() |
+
+## View
+
+| Before | 2.x with Shim | 3.x with Shim |
+|---|---|---|
+| $this->Html->url() | $this->Url->build() | $this->Url->build() |
+
+- Start using JsonShim instead of Json view to have 3.x default of how to encode output (otherwise BC break when migrating).
+
+## Routing
+
+in URLs
+
+- ext => _ext
+- full_base => _full
+
+to avoid those silently failing when upgrading.
+
+## Security
+
+Migrate to 3.x defaults without BC changes.
+
+- Using FallbackHasher
+
+
+## More
+And of course lots of deprecation warnings that can be enabled to find hidden issues that will often silently break when upgrading. Better to get rid of them before!
