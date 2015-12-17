@@ -10,7 +10,8 @@ Shimming overview for a CakePHP app.
 | updateAll() | updateAllJoinless() | updateAll() |
 | deleteAll() with callbacks | deleteAllJoinless() | deleteAll() |
 | deleteAll() without callbacks | deleteAllRaw() | ? |
-| find('first') with exeption | get()/record() | get()/record() |
+| id and get()/find('first') with exeption | get() | get() |
+| id and find('first') without exception | record() | record() |
 | save($array) | save($array) | saveArray($array) | 
 | $this->Behaviors->load() | $this->addBehavior() | $this->addBehavior |
 | $this->Behaviors->unload() | $this->removeBehavior() | $this->removeBehavior |
