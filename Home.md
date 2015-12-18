@@ -50,6 +50,8 @@ Migrate to 3.x defaults without BC changes.
 
 - Using FallbackHasher
 
+## Testing
+For Controllers use ShimIntegrationTestCase instead of ControllerTestCase in 2.x to easily upgrade those without changes to 3.x IntegrationTestCase.
 
 ## More
 And of course lots of deprecation warnings that can be enabled to find hidden issues that will often silently break when upgrading. Better to get rid of them before!
