@@ -12,7 +12,7 @@ Shimming overview for a CakePHP app.
 | deleteAll() without callbacks | deleteAllRaw() | ? |
 | find('first') by id with manuell exception | get($id) | get($id) |
 | read() / find('first') by id without exception | record() | record() |
-| exists() without explicit id | existsById($id) / existsByConditions($conditionsArray) | exists($conditionsArray) |
+| exists() without explicit id | existsById($id) / exists($conditionsArray) | exists($conditionsArray) |
 | delete() without explicit id | delete($id) | delete($id) |
 | save($array) | save($array) | saveArray($array) | 
 | $this->Behaviors->load() | $this->addBehavior() | $this->addBehavior |
