@@ -6,7 +6,7 @@ Shimming overview for a CakePHP app.
 |---|---|---|
 | field() | fieldByConditions() | field() |
 | saveField() | saveFieldById() | saveField() |
-| hasAny() | find('count') directly | - |
+| hasAny() | find('count') / exists() directly | - |
 | updateAll() | updateAllJoinless() | updateAll() |
 | deleteAll() with callbacks | deleteAllJoinless() | deleteAll() |
 | deleteAll() without callbacks | deleteAllRaw() | ? |
