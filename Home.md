@@ -46,9 +46,9 @@ to avoid those silently failing when upgrading.
 
 ## Security
 
-Migrate to 3.x defaults without BC changes.
+Migrate to 3.x defaults without BC breaking changes.
 
-- Using FallbackHasher
+- Using FallbackHasher in 2.x already.
 
 ## Testing
 For Controllers use ShimIntegrationTestCase instead of ControllerTestCase in 2.x to easily upgrade those without changes to 3.x IntegrationTestCase.
