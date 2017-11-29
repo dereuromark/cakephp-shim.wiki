@@ -1,5 +1,10 @@
 Shimming overview for a CakePHP app.
 
+## Generic
+Useful links and articles:
+- https://www.dereuromark.de/2016/10/03/use-3-x-migrations-for-your-2-x-cakephp-app/
+- [add yours here]
+
 ## Model
 
 | Before | 2.x with Shim | 3.x with Shim |
