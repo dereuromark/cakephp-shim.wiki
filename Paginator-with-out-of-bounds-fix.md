@@ -1,4 +1,4 @@
-Drop this into your src/Controller/Component folder and it will work out of the box:
+Drop this into your src/Controller/Component folder and it will work out of the box: 
 
 ```php
 <?php
