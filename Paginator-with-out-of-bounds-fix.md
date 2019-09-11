@@ -51,3 +51,9 @@ class PaginatorComponent extends CorePaginatorComponent
     }
 }
 ```
+
+### Why is this a snippet
+and not as class directly in Shim plugin etc?
+
+You might want to add a custom `$this->Flash->error()` for this case, or you want to log this as well.
+So having this as copy and paste for your app allows easier customization for the time being.
