@@ -1,19 +1,19 @@
-Shimming overview for a CakePHP app.
-
-## Generic
-Useful links and articles:
-- https://www.dereuromark.de/2016/10/03/use-3-x-migrations-for-your-2-x-cakephp-app/
-- [add yours here]
-
 ## CakePHP version map
 
 | Shim plugin | CakePHP core | PHP min |
 |---|---|---|
-|0.x|2.x|PHP 5.4|
-|1.x|3.x|PHP 5.6|
-|2.x|4.x|PHP 7.2|
+|0.x (cake2 branch)|2.x|PHP 5.4|
+|1.x (master branch)|3.x|PHP 5.6|
+|2.x (cake4 branch)|4.x|PHP 7.2|
 
-## Model
+## Shimming overview for a CakePHP app.
+
+### Generic
+Useful links and articles:
+- https://www.dereuromark.de/2016/10/03/use-3-x-migrations-for-your-2-x-cakephp-app/
+- [add yours here]
+
+### Model
 
 | Before | 2.x with Shim | 3.x with Shim |
 |---|---|---|
@@ -33,14 +33,14 @@ Useful links and articles:
 | $this->Behaviors->loaded() | $this->hasBehavior() | $this->hasBehavior() |
 | $this->... (alias, table, ...) | $this->...() | $this->...() |
 
-## Controller
+### Controller
 
 | Before | 2.x with Shim | 3.x with Shim |
 |---|---|---|
 | $this->Components->load() | loadComponent() | loadComponent() |
 | __construct() overwriting | initialize() | initialize() |
 
-## View
+### View
 
 | Before | 2.x with Shim | 3.x with Shim |
 |---|---|---|
@@ -57,14 +57,14 @@ in URLs
 
 to avoid those silently failing when upgrading.
 
-## Security
+### Security
 
 Migrate to 3.x defaults without BC breaking changes.
 
 - Using FallbackHasher in 2.x already.
 
-## Testing
+### Testing
 For Controllers use ShimIntegrationTestCase instead of ControllerTestCase in 2.x to easily upgrade those without changes to 3.x IntegrationTestCase.
 
-## More
+### More
 And of course lots of deprecation warnings that can be enabled to find hidden issues that will often silently break when upgrading. Better to get rid of them before!
