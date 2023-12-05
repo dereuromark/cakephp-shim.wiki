@@ -1,3 +1,5 @@
+For CakePHP 3/4
+
 Drop this into your src/Controller/Component folder and it will work out of the box: 
 
 ```php
