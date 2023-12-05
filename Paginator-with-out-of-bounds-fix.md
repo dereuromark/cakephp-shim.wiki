@@ -1,4 +1,4 @@
-For CakePHP 3/4
+Note: For CakePHP 3/4, For CakePHP 5+ see https://github.com/dereuromark/cakephp-shim/releases/tag/3.2.0
 
 Drop this into your src/Controller/Component folder and it will work out of the box: 
 
